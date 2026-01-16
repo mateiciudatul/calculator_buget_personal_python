@@ -1,0 +1,17 @@
+[
+    {
+        "tip": "Venit",
+        "categorie": "Salariu",
+        "suma": 3000.0
+    },
+    {
+        "tip": "Cheltuiala",
+        "categorie": "Abonament",
+        "suma": 100.0
+    },
+    {
+        "tip": "Cheltuiala",
+        "categorie": "Mnancare",
+        "suma": 500.0
+    }
+]
